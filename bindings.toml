@@ -1,0 +1,62 @@
+[[keyboard.bindings]]
+key = "B"
+mods = "Control|Shift"
+chars = "\u001b[1;6D"
+
+[[keyboard.bindings]]
+key = "F"
+mods = "Control|Shift"
+chars = "\u001b[1;6C"
+
+[[keyboard.bindings]]
+key = "P"
+mods = "Control|Shift"
+chars = "\u001b[1;6A"
+
+[[keyboard.bindings]]
+key = "N"
+mods = "Control|Shift"
+chars = "\u001b[1;6B"
+
+[[keyboard.bindings]]
+key = "Backspace"
+mods = "Control"
+chars = "\u001b[1;6E"
+
+[[keyboard.bindings]]
+key = "Delete"
+mods = "Control"
+chars = "\u001b[1;6F"
+
+
+[[keyboard.bindings]]
+key = "Enter"
+mods = "Control"
+chars = "\u001b[1;6G"
+
+
+# [[keyboard.bindings]]
+# key = "w"
+# mods = "Control"
+# action="Quit"
+
+[[keyboard.bindings]]
+key = "a"
+mods = "Alt|Shift"
+chars = "\u001b[1;6H"
+
+[[keyboard.bindings]]
+key = "d"
+mods = "Alt|Shift"
+chars = "\u001b[1;6I"
+
+[[keyboard.bindings]]
+key = "w"
+mods = "Alt|Shift"
+chars = "\u001b[1;6J"
+
+[[keyboard.bindings]]
+key = "s"
+mods = "Alt|Shift"
+chars = "\u001b[1;6K"
+

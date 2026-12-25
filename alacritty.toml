@@ -1,0 +1,49 @@
+[terminal]
+osc52="CopyPaste"
+
+[window]
+decorations="none"
+opacity=1
+blur=true
+padding={
+  x=5,
+  y=5
+}
+startup_mode="Maximized"
+
+[window.dimensions]
+columns=160
+lines=34
+# columns=180
+# lines=42
+
+[scrolling]
+history=2000
+multiplier=3 # number of lines when scrolling 
+
+[selection]
+save_to_clipboard=true
+
+[font.normal]
+family = "Iosevka"
+# family="Doto"
+style = "Bold"
+
+[font]
+size=15
+# size=12
+
+[cursor.style]
+# shape="Underline"
+# shape="Block"
+shape="Beam"
+blinking="Always"
+[cursor]
+blink_interval=200
+blink_timeout=3 # in seconds
+
+[cursor.vi_mode_style]
+shape="Block"
+
+[general]
+import=["bindings.toml","theme.toml"]
